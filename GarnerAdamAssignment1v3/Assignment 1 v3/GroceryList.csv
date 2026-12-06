@@ -1,0 +1,101 @@
+GroceryID,Category,Item,Quantity
+101,Fruit,Apple,15
+102,Fruit,Banana,8
+103,Fruit,Orange,12
+104,Fruit,Pear,6
+105,Fruit,Grape,20
+106,Fruit,Mango,4
+107,Fruit,Strawberry,25
+108,Fruit,Blueberry,18
+109,Fruit,Raspberry,10
+110,Fruit,Kiwi,7
+201,Vegetable,Carrot,30
+202,Vegetable,Broccoli,12
+203,Vegetable,Spinach,15
+204,Vegetable,Lettuce,8
+205,Vegetable,Tomato,20
+206,Vegetable,Cucumber,10
+207,Vegetable,Potato,25
+208,Vegetable,Onion,15
+209,Vegetable,Garlic,12
+210,Vegetable,Bell Pepper,14
+301,Dairy,Milk,6
+302,Dairy,Cheese,8
+303,Dairy,Yogurt,12
+304,Dairy,Butter,4
+305,Dairy,Cream,3
+306,Dairy,Sour Cream,5
+307,Dairy,Ice Cream,7
+308,Dairy,Cottage Cheese,4
+309,Dairy,String Cheese,10
+310,Dairy,Heavy Cream,2
+401,Meat,Chicken Breast,5
+402,Meat,Ground Beef,6
+403,Meat,Pork Chops,4
+404,Meat,Turkey,3
+405,Meat,Bacon,8
+406,Meat,Ham,4
+407,Meat,Sausage,6
+408,Meat,Lamb,2
+409,Meat,Veal,3
+410,Meat,Duck,1
+501,Seafood,Salmon,4
+502,Seafood,Tuna,6
+503,Seafood,Shrimp,8
+504,Seafood,Cod,5
+505,Seafood,Halibut,3
+506,Seafood,Crab,2
+507,Seafood,Lobster,1
+508,Seafood,Mussels,10
+509,Seafood,Clams,12
+510,Seafood,Tilapia,6
+601,Canned Goods,Soup,15
+602,Canned Goods,Beans,20
+603,Canned Goods,Corn,12
+604,Canned Goods,Tuna,18
+605,Canned Goods,Tomato Sauce,10
+606,Canned Goods,Green Beans,14
+607,Canned Goods,Peaches,8
+608,Canned Goods,Pineapple,6
+609,Canned Goods,Pickles,25
+610,Canned Goods,Olives,16
+701,Bakery,Bread,12
+702,Bakery,Bagels,8
+703,Bakery,Muffins,15
+704,Bakery,Croissants,10
+705,Bakery,Cookies,24
+706,Bakery,Cake,2
+707,Bakery,Pie,3
+708,Bakery,Donuts,18
+709,Bakery,Rolls,20
+710,Bakery,Baguette,5
+801,Snacks,Chips,30
+802,Snacks,Pretzels,15
+803,Snacks,Popcorn,12
+804,Snacks,Crackers,20
+805,Snacks,Nuts,10
+806,Snacks,Trail Mix,8
+807,Snacks,Granola Bars,25
+808,Snacks,Candy,40
+809,Snacks,Chocolate,35
+810,Snacks,Dried Fruit,15
+901,Beverages,Coffee,10
+902,Beverages,Tea,15
+903,Beverages,Soda,24
+904,Beverages,Water,36
+905,Beverages,Juice,18
+906,Beverages,Energy Drinks,12
+907,Beverages,Sports Drinks,20
+908,Beverages,Hot Chocolate,6
+909,Beverages,Lemonade,8
+910,Beverages,Sparkling Water,15
+1001,Condiments,Ketchup,8
+1002,Condiments,Mustard,6
+1003,Condiments,Mayonnaise,5
+1004,Condiments,Hot Sauce,4
+1005,Condiments,BBQ Sauce,7
+1006,Condiments,Salad Dressing,10
+1007,Condiments,Soy Sauce,3
+1008,Condiments,Honey,4
+1009,Condiments,Maple Syrup,3
+1010,Condiments,Ranch Dressing,9
